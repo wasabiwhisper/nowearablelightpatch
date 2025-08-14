@@ -1,0 +1,14 @@
+{
+    "type": "code",
+    "modid": "nowearablelightpatch",
+    "name": "No Wearable Light Patch",
+    "authors": [
+        "wasabiii"
+    ],
+    "description": "Unpatches the wearable light patch by GlooMeClasses.",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.20.12",
+        "gloomeclasses": "1.0.6"
+    }
+}
